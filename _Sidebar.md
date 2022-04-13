@@ -1,2 +1,3 @@
 - [Home](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/wiki)
 - [Installation](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/wiki/Installation)
+- [Usage](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/wiki/Usage)
