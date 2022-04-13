@@ -1,0 +1,1 @@
+To install this PQS, just drop the .dll file anywhere inside the ``GameData`` folder. Download the .dll from the [releases](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases/tag/0.2) section.
