@@ -17,6 +17,6 @@ VertexMitchellNetravaliHeightMap
 }
 ```
 
-The ``B`` and ``C`` parameters, which by default are both 1/3, control the filtering.
+The ``B`` and ``C`` parameters control the filtering.
 
-The values ``B = 1`` and ``C = 0`` yield the smooth-est results, but it might ignore details from the heightmap.
+The values ``B = 1`` and ``C = 0`` yield the smooth-est results, but it might ignore details from the heightmap. These are also the default values for both, so you can skip writting them in the configuration if you really like them.
