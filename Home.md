@@ -2,4 +2,10 @@ Mod for Kerbal Space Program that adds a custom PQS Mod which implements a varia
 
 This reduces the amount of _pixelization_ at cliffs and other decently-detailed areas of a heightmap.
 
-This mod still requires testing (Just in case), so use it with caution.
+This mod might still require some testing, but the obvious problems have been fixed.
+
+More information:
+
+- [Installation](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/wiki/Installation)
+- [Usage](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/wiki/Usage)
+- [Comparisons](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/wiki/Comparisons)
