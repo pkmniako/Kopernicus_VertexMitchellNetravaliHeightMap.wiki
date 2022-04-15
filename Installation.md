@@ -1,1 +1,1 @@
-To install this PQS, just drop the folder ``000_NiakoUtils`` inside the ``GameData`` folder. Download the PQS mod from the [releases] page. (https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) section.
+To install this PQS, just drop the folder ``000_NiakoUtils`` inside the ``GameData`` folder. Download the PQS mod from the [releases](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) section.
