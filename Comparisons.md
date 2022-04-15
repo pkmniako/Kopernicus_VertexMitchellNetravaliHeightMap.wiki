@@ -9,3 +9,7 @@
 ### VertexMitchellNetravaliHeightmap (B = 1, C = 0)
 
 ![](https://cdn.discordapp.com/attachments/962693947719835708/964238463287304224/unknown.png)
+
+### VertexMitchellNetravaliHeightmap (B = 0.33, C = 0.33)
+
+![](https://cdn.discordapp.com/attachments/962693947719835708/964237071315267634/unknown.png)
