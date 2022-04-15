@@ -1,3 +1,5 @@
+The following images only use one PQS at the same time.
+
 ### VertexHeightMap (Stock)
 
 ![](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/blob/main/README_IMGs/comparison_VertexHeightMap.png)
