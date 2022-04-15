@@ -5,3 +5,7 @@
 ### VertexMitchellNetravaliHeightMap (B = 1, C = 0)
 
 ![](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/blob/main/README_IMGs/comparison_B1_C0.png)
+
+### VertexMitchellNetravaliHeightmap (B = 1, C = 0)
+
+![](https://cdn.discordapp.com/attachments/962693947719835708/964238463287304224/unknown.png)
